@@ -32,15 +32,11 @@ The Decision Tree model achieved 93.33% accuracy, outperforming the baseline mod
 - Scikit-learn
 - Pandas
 
-- Task 02 – Train and Compare Models
+Task 02 – Train and Compare Models
 
 Project Overview
 
-This project focuses on training and comparing three different machine learning classification algorithms using the Iris dataset.
-
-Dataset
-
-- Iris Dataset (Scikit-learn)
+Trained and compared three different machine learning classification algorithms using the Iris dataset.
 
 Algorithms Used
 
@@ -48,14 +44,21 @@ Algorithms Used
 - K-Nearest Neighbors (KNN)
 - Random Forest Classifier
 
-Workflow
+Tools and Libraries
+
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Jupyter Notebook
+
+Methodology
 
 - Loaded the Iris dataset.
-- Split the data into 80% training and 20% testing.
+- Split the dataset into 80% training and 20% testing.
 - Used the same train-test split for all three models.
-- Applied feature scaling for KNN.
-- Trained and tested all three models.
-- Compared model performance using evaluation metrics.
+- Applied StandardScaler for KNN.
+- Trained and tested three classification models.
 
 Evaluation Metrics
 
@@ -64,36 +67,11 @@ Evaluation Metrics
 - Recall (Macro)
 - F1-Score (Macro)
 
-Best Model
+Results
 
-Decision Tree achieved the highest F1-score of 93.33% in this experiment.
-
-Technologies Used
-
-- Python
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Jupyter Notebook
-
-How to Run
-
-1. Clone or download this repository.
-
-2. Install the required libraries:
-   
-   "pip install pandas scikit-learn matplotlib"
-
-3. Open the notebook in Jupyter Notebook or Google Colab.
-
-4. Run all cells in order.
+- Compared the performance of all three models.
+- Decision Tree achieved the highest F1-score of 93.33%.
 
 Conclusion
 
-Three classification algorithms were trained and evaluated using identical training and testing data. Their performance was compared using multiple evaluation metrics to identify the best-performing model.
-
-## How to Run
-1. Download the notebook.
-2. Open https://colab.research.google.com/
-3. Upload the notebook.
-4. Run the cells from top to bottom.
+Successfully trained and compared three classification algorithms using identical training and testing data. Decision Tree achieved the best F1-score in this experiment.
